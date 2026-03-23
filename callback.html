@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>TikTok Auth</title></head>
+<body>
+<h2>Redirecting...</h2>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const code = params.get('code');
+  const state = params.get('state');
+  if (code) {
+    window.location.href = 'http://31.97.189.245:3000/api/auth/tiktok/callback?code=' + encodeURIComponent(code);
+  } else {
+    document.body.innerHTML = '<h2>Error: No authorization code</h2><p>' + (params.get('error') || 'Unknown error') + '</p>';
+  }
+</script>
+</body>
+</html>
