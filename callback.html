@@ -1,17 +1,38 @@
 <!DOCTYPE html>
 <html>
-<head><title>TikTok Auth</title></head>
+<head>
+<title>TikTok Authorization</title>
+<style>
+body { font-family: -apple-system, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; background: #0a0a0f; color: #f0f0f5; }
+.card { background: #1a1a26; padding: 40px; border-radius: 16px; text-align: center; max-width: 400px; }
+h2 { color: #06d6a0; }
+p { color: #8888aa; }
+.spinner { border: 3px solid #333; border-top: 3px solid #06d6a0; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 20px auto; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+</style>
+</head>
 <body>
-<h2>Redirecting...</h2>
+<div class="card">
+<div class="spinner"></div>
+<h2>Connecting TikTok...</h2>
+<p>Redirecting to AI Shorts Factory...</p>
+</div>
 <script>
-  const params = new URLSearchParams(window.location.search);
-  const code = params.get('code');
-  const state = params.get('state');
-  if (code) {
-    window.location.href = 'http://31.97.189.245:3000/api/auth/tiktok/callback?code=' + encodeURIComponent(code);
-  } else {
-    document.body.innerHTML = '<h2>Error: No authorization code</h2><p>' + (params.get('error') || 'Unknown error') + '</p>';
-  }
+var params = new URLSearchParams(window.location.search);
+var code = params.get('code');
+var state = params.get('state');
+var error = params.get('error');
+if (error) {
+  document.querySelector('h2').textContent = 'Authorization Failed';
+  document.querySelector('p').textContent = error;
+  document.querySelector('.spinner').style.display = 'none';
+} else if (code) {
+  window.location.href = 'http://31.97.189.245:3000/api/auth/tiktok/callback?code=' + encodeURIComponent(code) + '&state=' + encodeURIComponent(state || '');
+} else {
+  document.querySelector('h2').textContent = 'No authorization code';
+  document.querySelector('p').textContent = 'Please try again.';
+  document.querySelector('.spinner').style.display = 'none';
+}
 </script>
 </body>
 </html>
