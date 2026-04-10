@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tiktok-developers-site-verification" content="nyR5KlRQM0FTEo0wObN8jn2swnMs5QmO">
+<meta name="description" content="AI Shorts Factory - Privacy Policy. How we handle user data for our AI video creation platform.">
+<title>AI Shorts Factory - Privacy Policy</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:#0a0a0f;color:#f0f0f5;min-height:100vh}
+.container{max-width:800px;margin:0 auto;padding:40px 24px 60px}
+.nav{display:flex;align-items:center;gap:12px;margin-bottom:40px;padding-bottom:16px;border-bottom:1px solid #2a2a3a}
+.nav a{color:#8888aa;text-decoration:none;font-size:13px;transition:color .2s}
+.nav a:hover{color:#7c3aed}
+.nav .sep{color:#55556a}
+h1{font-size:28px;font-weight:700;margin-bottom:8px;background:linear-gradient(135deg,#ff3366,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.updated{color:#8888aa;font-size:13px;margin-bottom:32px}
+h2{color:#f0f0f5;font-size:18px;margin-top:32px;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #1a1a26}
+h3{color:#e0e0f0;font-size:15px;margin-top:20px;margin-bottom:8px}
+p,li{color:#bbbbd0;line-height:1.8;font-size:15px;margin-bottom:8px}
+ul{margin-left:20px;margin-bottom:16px}
+li{margin-bottom:4px}
+strong{color:#f0f0f5}
+code{background:#1a1a26;padding:2px 8px;border-radius:4px;font-size:13px;color:#7c3aed}
+a{color:#7c3aed;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #1a1a26;font-size:14px}
+th{color:#8888aa;font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.5px}
+td{color:#bbbbd0}
+.footer{margin-top:48px;padding-top:20px;border-top:1px solid #2a2a3a;text-align:center}
+.footer a{color:#8888aa;font-size:13px;margin:0 12px}
+.footer p{color:#55556a;font-size:12px;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav class="nav">
+    <a href="https://app.trbm.shop">AI Shorts Factory</a>
+    <span class="sep">/</span>
+    <a href="https://app.trbm.shop/terms">Terms of Service</a>
+    <span class="sep">|</span>
+    <a href="https://app.trbm.shop/privacy" style="color:#f0f0f5">Privacy Policy</a>
+  </nav>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: April 3, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p><strong>AI Shorts Factory</strong> (<a href="https://app.trbm.shop">https://app.trbm.shop</a>) is a multi-user content creation platform that helps creators generate and publish AI-powered short-form videos. This Privacy Policy explains how we collect, use, store, and protect information from our users when they use our platform and connect their social media accounts.</p>
+
+  <h2>2. Information We Collect</h2>
+  <p>When a user connects their TikTok account to AI Shorts Factory, we collect and store the following data:</p>
+  <table>
+    <tr><th>Data</th><th>Purpose</th><th>TikTok Scope</th></tr>
+    <tr><td>TikTok User ID (Open ID)</td><td>Identify the user's connected account</td><td><code>user.info.basic</code></td></tr>
+    <tr><td>Display Name</td><td>Show connected account in the user's dashboard</td><td><code>user.info.basic</code></td></tr>
+    <tr><td>OAuth Access Token</td><td>Authenticate API requests on behalf of the user</td><td>OAuth 2.0</td></tr>
+    <tr><td>OAuth Refresh Token</td><td>Maintain the user's authenticated session</td><td>OAuth 2.0</td></tr>
+  </table>
+  <p>We do <strong>not</strong> collect users' TikTok passwords, follower lists, private messages, or any existing content from their TikTok accounts.</p>
+
+  <h3>Additional Data</h3>
+  <p>When users interact with the platform, we may also collect:</p>
+  <ul>
+    <li><strong>Video metadata</strong> &mdash; titles, captions, and publishing settings chosen by the user</li>
+    <li><strong>Usage data</strong> &mdash; video production counts, scheduling preferences, and publishing history</li>
+    <li><strong>Technical data</strong> &mdash; browser type, IP address, and access timestamps for security purposes</li>
+  </ul>
+
+  <h2>3. How We Use Your Information</h2>
+  <ul>
+    <li><strong>Authentication</strong> &mdash; Maintain each user's TikTok connection session</li>
+    <li><strong>Video Upload</strong> &mdash; Upload AI-generated videos to the user's TikTok account via <code>video.upload</code></li>
+    <li><strong>Video Publishing</strong> &mdash; Publish uploaded videos on TikTok via <code>video.publish</code> with user-specified settings</li>
+    <li><strong>Dashboard Display</strong> &mdash; Show the user's account name, connection status, and publishing history</li>
+    <li><strong>Service Improvement</strong> &mdash; Analyze aggregate usage patterns to improve the platform for all users</li>
+  </ul>
+  <p>Each user's data is isolated. We do not use one user's data to serve another user, and we do not use personal data for advertising purposes.</p>
+
+  <h2>4. Data Storage & Security</h2>
+  <p>User data is stored in a SQLite database on our secured server. Security measures include:</p>
+  <ul>
+    <li>Per-user token isolation (each user's tokens are stored separately and not shared)</li>
+    <li>Server-side token storage (tokens are never exposed to client-side code)</li>
+    <li>HTTPS encryption for all communications with TikTok APIs and our platform</li>
+    <li>Access restricted to authenticated server processes only</li>
+    <li>No data replication to third-party cloud services</li>
+  </ul>
+
+  <h2>5. Data Sharing</h2>
+  <p>We do <strong>not</strong> sell, trade, rent, or share users' personal information with any third parties. User data is only transmitted to:</p>
+  <ul>
+    <li><strong>TikTok API</strong> &mdash; For authentication and video publishing (as authorized by the user)</li>
+    <li><strong>YouTube API</strong> &mdash; Only if the user separately connects their YouTube account</li>
+    <li><strong>AI Service Providers</strong> &mdash; For video generation (no personal user data is sent; only content prompts)</li>
+  </ul>
+
+  <h2 id="data-deletion">6. Data Retention & Deletion</h2>
+  <p>User tokens are stored only as long as their account remains connected. To delete your data:</p>
+  <ul>
+    <li><strong>Disconnect</strong> your TikTok account from the dashboard &mdash; all tokens and associated data are immediately deleted</li>
+    <li><strong>Email</strong> <a href="mailto:ankaibua@gmail.com">ankaibua@gmail.com</a> to request complete data deletion</li>
+    <li>You can also revoke access from <a href="https://www.tiktok.com/setting/security" target="_blank">TikTok Security Settings</a></li>
+  </ul>
+  <p>Upon receiving a deletion request, we will remove all user data within 30 days and confirm deletion via email.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>AI Shorts Factory is not intended for users under 18 years of age. We do not knowingly collect personal information from minors. If you believe we have collected such information, please contact us immediately and we will promptly delete it.</p>
+
+  <h2>8. Your Rights</h2>
+  <p>All users have the right to:</p>
+  <ul>
+    <li><strong>Access</strong> &mdash; Request a copy of the personal data we hold about you</li>
+    <li><strong>Correction</strong> &mdash; Request correction of inaccurate data</li>
+    <li><strong>Deletion</strong> &mdash; Request deletion of your data at any time</li>
+    <li><strong>Portability</strong> &mdash; Request your data in a machine-readable format</li>
+    <li><strong>Withdraw Consent</strong> &mdash; Disconnect your account and revoke API access at any time</li>
+    <li><strong>Revoke TikTok Access</strong> &mdash; Remove our app from your <a href="https://www.tiktok.com/setting/security" target="_blank">TikTok settings</a></li>
+  </ul>
+
+  <h2>9. International Users</h2>
+  <p>AI Shorts Factory is accessible to users worldwide. By using the platform, you consent to the transfer and processing of your data on our servers. We apply the same privacy protections to all users regardless of location.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date. We will notify active users of significant changes. Continued use of the service constitutes acceptance of the updated policy.</p>
+
+  <h2>11. Contact</h2>
+  <p>For privacy concerns, data requests, or questions about this policy, contact: <a href="mailto:ankaibua@gmail.com">ankaibua@gmail.com</a></p>
+
+  <div class="footer">
+    <a href="https://app.trbm.shop">Home</a>
+    <a href="https://app.trbm.shop/terms">Terms</a>
+    <a href="https://app.trbm.shop/privacy">Privacy</a>
+    <p>&copy; 2026 AI Shorts Factory. All rights reserved.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="tiktok-developers-site-verification" content="nyR5KlRQM0FTEo0wObN8jn2swnMs5QmO">
+<meta name="description" content="AI Shorts Factory - Terms of Service for our AI-powered video creation platform for content creators">
+<title>AI Shorts Factory - Terms of Service</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'DM Sans',sans-serif;background:#0a0a0f;color:#f0f0f5;min-height:100vh}
+.container{max-width:800px;margin:0 auto;padding:40px 24px 60px}
+.nav{display:flex;align-items:center;gap:12px;margin-bottom:40px;padding-bottom:16px;border-bottom:1px solid #2a2a3a}
+.nav a{color:#8888aa;text-decoration:none;font-size:13px;transition:color .2s}
+.nav a:hover{color:#7c3aed}
+.nav .sep{color:#55556a}
+h1{font-size:28px;font-weight:700;margin-bottom:8px;background:linear-gradient(135deg,#ff3366,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.updated{color:#8888aa;font-size:13px;margin-bottom:32px}
+h2{color:#f0f0f5;font-size:18px;margin-top:32px;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid #1a1a26}
+p,li{color:#bbbbd0;line-height:1.8;font-size:15px;margin-bottom:8px}
+ul{margin-left:20px;margin-bottom:16px}
+li{margin-bottom:4px}
+code{background:#1a1a26;padding:2px 8px;border-radius:4px;font-size:13px;color:#7c3aed}
+a{color:#7c3aed;text-decoration:none}
+a:hover{text-decoration:underline}
+strong{color:#f0f0f5}
+.footer{margin-top:48px;padding-top:20px;border-top:1px solid #2a2a3a;text-align:center}
+.footer a{color:#8888aa;font-size:13px;margin:0 12px}
+.footer p{color:#55556a;font-size:12px;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="container">
+  <nav class="nav">
+    <a href="https://app.trbm.shop">AI Shorts Factory</a>
+    <span class="sep">/</span>
+    <a href="https://app.trbm.shop/terms" style="color:#f0f0f5">Terms of Service</a>
+    <span class="sep">|</span>
+    <a href="https://app.trbm.shop/privacy">Privacy Policy</a>
+  </nav>
+
+  <h1>Terms of Service</h1>
+  <p class="updated">Last updated: April 3, 2026</p>
+
+  <h2>1. Service Description</h2>
+  <p><strong>AI Shorts Factory</strong> (<a href="https://app.trbm.shop">https://app.trbm.shop</a>) is a multi-user content creation platform that empowers creators to generate short-form videos using artificial intelligence and publish them to social media platforms including YouTube and TikTok.</p>
+  <p>The platform provides the following services to registered users:</p>
+  <ul>
+    <li><strong>AI Script Generation</strong> &mdash; Automatically generate engaging video scripts using AI models</li>
+    <li><strong>AI Image & Video Creation</strong> &mdash; Generate images and render short-form videos from scripts</li>
+    <li><strong>Audio Synthesis</strong> &mdash; Text-to-speech narration with multiple voice options</li>
+    <li><strong>Multi-Platform Publishing</strong> &mdash; Publish videos directly to users' connected TikTok and YouTube accounts</li>
+    <li><strong>Dashboard & Analytics</strong> &mdash; Track video production, scheduling, and publishing status</li>
+  </ul>
+
+  <h2>2. Eligibility</h2>
+  <p>AI Shorts Factory is available to content creators, businesses, and agencies worldwide. By using the service, you represent that:</p>
+  <ul>
+    <li>You are at least 18 years of age (or the age of majority in your jurisdiction)</li>
+    <li>You have the legal authority to agree to these terms</li>
+    <li>You will use the service in compliance with all applicable laws and platform policies</li>
+  </ul>
+
+  <h2>3. User Accounts & Registration</h2>
+  <p>Users access the platform through our web dashboard at <a href="https://app.trbm.shop">https://app.trbm.shop</a>. To use social media publishing features, users must connect their accounts via official OAuth flows:</p>
+  <ul>
+    <li><strong>TikTok</strong> &mdash; OAuth 2.0 authorization via TikTok Login Kit</li>
+    <li><strong>YouTube</strong> &mdash; OAuth 2.0 authorization via Google APIs</li>
+  </ul>
+  <p>Each user connects their own social media accounts. We do not share access tokens between users or publish content to accounts without explicit user authorization.</p>
+
+  <h2>4. TikTok Integration</h2>
+  <p>Our application integrates with TikTok's Content Posting API to provide users with the following functionality:</p>
+  <ul>
+    <li><strong>User Authentication</strong> &mdash; OAuth 2.0 login via TikTok (<code>user.info.basic</code>) to identify the connected account</li>
+    <li><strong>Video Upload</strong> &mdash; Upload AI-generated videos to the user's TikTok account (<code>video.upload</code>)</li>
+    <li><strong>Video Publishing</strong> &mdash; Publish uploaded videos on TikTok with user-specified captions and settings (<code>video.publish</code>)</li>
+  </ul>
+  <p>By connecting your TikTok account, you authorize AI Shorts Factory to perform these actions on your behalf. You may revoke this authorization at any time from the dashboard or from your <a href="https://www.tiktok.com/setting/security" target="_blank">TikTok Security Settings</a>.</p>
+
+  <h2>5. Content Responsibility</h2>
+  <p>Users are solely responsible for the content published to their social media accounts through our platform. Each user agrees to:</p>
+  <ul>
+    <li>Comply with <a href="https://www.tiktok.com/community-guidelines" target="_blank">TikTok's Community Guidelines</a></li>
+    <li>Comply with <a href="https://developers.tiktok.com/doc/tiktok-api-v2-terms-of-service" target="_blank">TikTok API Terms of Service</a></li>
+    <li>Not publish content that infringes intellectual property rights</li>
+    <li>Not publish misleading, harmful, or illegal content</li>
+    <li>Properly disclose AI-generated content as required by platform policies</li>
+    <li>Review all AI-generated content before publishing</li>
+  </ul>
+
+  <h2>6. Acceptable Use</h2>
+  <p>Users may not use AI Shorts Factory to:</p>
+  <ul>
+    <li>Generate or distribute content that violates any laws or regulations</li>
+    <li>Impersonate other individuals or entities</li>
+    <li>Engage in spam, phishing, or other deceptive practices</li>
+    <li>Circumvent platform rate limits or abuse API quotas</li>
+    <li>Share account credentials or access tokens with third parties</li>
+  </ul>
+
+  <h2>7. Service Availability</h2>
+  <p>We provide the service "as is" without guarantees of uptime or availability. We reserve the right to modify, suspend, or discontinue any part of the service at any time with reasonable notice to affected users.</p>
+
+  <h2>8. Limitation of Liability</h2>
+  <p>AI Shorts Factory is not responsible for any content removal, account suspension, or other actions taken by TikTok, YouTube, or other platforms as a result of content published through our service. Users publish content at their own risk.</p>
+
+  <h2>9. Termination</h2>
+  <p>You may stop using the service at any time by disconnecting your social media accounts from the dashboard. Upon disconnection, all associated tokens and session data are immediately deleted. We reserve the right to terminate access for users who violate these terms or platform policies.</p>
+
+  <h2>10. Changes to Terms</h2>
+  <p>We may update these terms from time to time. Changes will be posted on this page with an updated revision date. Continued use of the service after changes constitutes acceptance of the updated terms.</p>
+
+  <h2>11. Contact</h2>
+  <p>For questions about these terms, contact us at: <a href="mailto:ankaibua@gmail.com">ankaibua@gmail.com</a></p>
+
+  <div class="footer">
+    <a href="https://app.trbm.shop">Home</a>
+    <a href="https://app.trbm.shop/terms">Terms</a>
+    <a href="https://app.trbm.shop/privacy">Privacy</a>
+    <p>&copy; 2026 AI Shorts Factory. All rights reserved.</p>
+  </div>
+</div>
+</body>
+</html>
